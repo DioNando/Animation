@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schemas Intermédiaires - Animations Adobe Animate/CreateJS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            color: white;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            color: rgba(255,255,255,0.8);
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        
+        .nav-button {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-button:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .animation-container {
+            background: rgba(255, 255, 255, 0.95);
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+        }
+        
+        .animation-title {
+            color: #c2185b;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #c2185b;
+            padding-bottom: 5px;
+            font-size: 1.5em;
+        }
+        
+        .canvas-wrapper {
+            text-align: center;
+            margin: 15px 0;
+        }
+        
+        canvas {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            max-width: 100%;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .controls {
+            text-align: center;
+            margin-top: 15px;
+        }
+        
+        .control-button {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .control-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .control-button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔧 Schemas Intermédiaires</h1>
+            <p>Concepts avancés et mécanismes complexes</p>
+            <a href="index.html" class="nav-button">🏠 Accueil</a>
+            <a href="schemas-basiques.html" class="nav-button">📚 Basiques</a>
+            <a href="schemas-recents.html" class="nav-button">🆕 Récents</a>
+            <a href="schemas-avances.html" class="nav-button">🚀 Avancés</a>
+        </div>
+        
+        <div class="animation-container">
+            <h2 class="animation-title">Schema 11 P V</h2>
+            <div class="canvas-wrapper">
+                <canvas id="canvas-schema11p" width="820" height="640"></canvas>
+            </div>
+            <div class="controls">
+                <button class="control-button" onclick="playAnimation('schema11p')">▶️ Play</button>
+                <button class="control-button" onclick="pauseAnimation('schema11p')">⏸️ Pause</button>
+                <button class="control-button" onclick="restartAnimation('schema11p')">🔄 Restart</button>
+            </div>
+        </div>
+        
+        <div class="animation-container">
+            <h2 class="animation-title">Schema 12 V</h2>
+            <div class="canvas-wrapper">
+                <canvas id="canvas-schema12" width="820" height="640"></canvas>
+            </div>
+            <div class="controls">
+                <button class="control-button" onclick="playAnimation('schema12')">▶️ Play</button>
+                <button class="control-button" onclick="pauseAnimation('schema12')">⏸️ Pause</button>
+                <button class="control-button" onclick="restartAnimation('schema12')">🔄 Restart</button>
+            </div>
+        </div>
+        
+        <div class="animation-container">
+            <h2 class="animation-title">Schema 13 V</h2>
+            <div class="canvas-wrapper">
+                <canvas id="canvas-schema13" width="820" height="640"></canvas>
+            </div>
+            <div class="controls">
+                <button class="control-button" onclick="playAnimation('schema13')">▶️ Play</button>
+                <button class="control-button" onclick="pauseAnimation('schema13')">⏸️ Pause</button>
+                <button class="control-button" onclick="restartAnimation('schema13')">🔄 Restart</button>
+            </div>
+        </div>
+        
+        <div class="animation-container">
+            <h2 class="animation-title">Schema 15 V</h2>
+            <div class="canvas-wrapper">
+                <canvas id="canvas-schema15" width="820" height="640"></canvas>
+            </div>
+            <div class="controls">
+                <button class="control-button" onclick="playAnimation('schema15')">▶️ Play</button>
+                <button class="control-button" onclick="pauseAnimation('schema15')">⏸️ Pause</button>
+                <button class="control-button" onclick="restartAnimation('schema15')">🔄 Restart</button>
+            </div>
+        </div>
+        
+        <div class="animation-container">
+            <h2 class="animation-title">Schema 16 v</h2>
+            <div class="canvas-wrapper">
+                <canvas id="canvas-schema16" width="820" height="640"></canvas>
+            </div>
+            <div class="controls">
+                <button class="control-button" onclick="playAnimation('schema16')">▶️ Play</button>
+                <button class="control-button" onclick="pauseAnimation('schema16')">⏸️ Pause</button>
+                <button class="control-button" onclick="restartAnimation('schema16')">🔄 Restart</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CreateJS Library -->
+    <script src="https://code.createjs.com/1.0.0/createjs.min.js"></script>
+    
+    <!-- Animation Scripts pour Schemas Intermédiaires -->
+    <script src="schema 11 P V.js"></script>
+    <script src="schema 12 V.js"></script>
+    <script src="schema 13 V.js"></script>
+    <script src="schema 15 V.js"></script>
+    <script src="schema 16 v.js"></script>
+    
+    <script>
+        // Variables globales pour stocker les instances des animations
+        let animations = {};
+        
+        // IDs des compositions pour cette page
+        const compositionIds = {
+            'schema11p': 'A8204D2801B4F76402549F5CA549D403',
+            'schema12': '9BB6B1617218ED4C924E4F4B91FFBA47',
+            'schema13': '536126937F8DC84F96FFC31AD69AEE9C',
+            'schema15': '26465FBB5E0FF040AA24FB13D01CD823',
+            'schema16': '3835DD10AD827E44AE84A105700C23C6'
+        };
+        
+        // Noms des classes principales pour cette page
+        const mainClasses = {
+            'schema11p': 'schema11PV',
+            'schema12': 'schema12V',
+            'schema13': 'schema13V',
+            'schema15': 'schema15V',
+            'schema16': 'schema16v'
+        };
+        
+        // Fonction pour initialiser une animation
+        function initAnimation(canvasId, animationKey, compositionId) {
+            try {
+                const canvas = document.getElementById(canvasId);
+                if (!canvas) {
+                    console.error(`Canvas ${canvasId} not found`);
+                    return;
+                }
+                
+                // Obtenir la composition
+                const composition = AdobeAn.getComposition(compositionId);
+                if (!composition) {
+                    console.error(`Composition ${compositionId} not found`);
+                    return;
+                }
+                
+                // Obtenir la bibliothèque
+                const lib = composition.getLibrary();
+                if (!lib) {
+                    console.error(`Library not found for ${animationKey}`);
+                    return;
+                }
+                
+                // Obtenir le nom de la classe principale
+                const mainClassName = mainClasses[animationKey];
+                if (!lib[mainClassName]) {
+                    console.error(`Main class ${mainClassName} not found for ${animationKey}`);
+                    return;
+                }
+                
+                // Créer l'exportRoot avec la classe principale
+                const exportRoot = new lib[mainClassName]();
+                
+                // Créer la stage et ajouter l'exportRoot
+                const stage = new lib.Stage(canvas);
+                stage.addChild(exportRoot);
+                
+                // Configurer l'animation
+                stage.update();
+                createjs.Ticker.framerate = 30;
+                createjs.Ticker.addEventListener("tick", stage);
+                
+                // Stocker les références
+                animations[animationKey] = {
+                    stage: stage,
+                    exportRoot: exportRoot,
+                    composition: composition,
+                    lib: lib
+                };
+                
+                console.log(`Animation ${animationKey} initialized successfully`);
+            } catch (error) {
+                console.error(`Error initializing ${animationKey}:`, error);
+            }
+        }
+        
+        // Fonctions de contrôle des animations
+        function playAnimation(animationKey) {
+            if (animations[animationKey] && animations[animationKey].stage) {
+                animations[animationKey].stage.play();
+            }
+        }
+        
+        function pauseAnimation(animationKey) {
+            if (animations[animationKey] && animations[animationKey].stage) {
+                animations[animationKey].stage.stop();
+            }
+        }
+        
+        function restartAnimation(animationKey) {
+            if (animations[animationKey] && animations[animationKey].stage) {
+                animations[animationKey].stage.seek(0);
+                animations[animationKey].stage.play();
+            }
+        }
+        
+        // Attendre que tous les scripts soient chargés
+        window.addEventListener('load', function() {
+            console.log('Schemas Intermédiaires page loaded, initializing animations...');
+            
+            // Attendre un petit délai pour s'assurer que toutes les compositions sont chargées
+            setTimeout(function() {
+                // Initialiser chaque animation de cette page
+                initAnimation('canvas-schema11p', 'schema11p', compositionIds.schema11p);
+                initAnimation('canvas-schema12', 'schema12', compositionIds.schema12);
+                initAnimation('canvas-schema13', 'schema13', compositionIds.schema13);
+                initAnimation('canvas-schema15', 'schema15', compositionIds.schema15);
+                initAnimation('canvas-schema16', 'schema16', compositionIds.schema16);
+            }, 200);
+        });
+        
+        // Gérer le redimensionnement de la fenêtre
+        window.addEventListener('resize', function() {
+            Object.keys(animations).forEach(key => {
+                if (animations[key] && animations[key].stage) {
+                    animations[key].stage.update();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

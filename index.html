@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie d'Animations - Adobe Animate/CreateJS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 40px;
+            font-size: 1.2em;
+        }
+        
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .nav-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .nav-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+        
+        .nav-card h2 {
+            color: #003D7C;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .nav-card p {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .nav-card .schema-list {
+            font-size: 0.9em;
+            color: #888;
+            margin-bottom: 20px;
+        }
+        
+        .nav-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .nav-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .stats {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 30px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .stats h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.3em;
+        }
+        
+        .stats p {
+            margin: 0;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Galerie d'Animations</h1>
+        <p class="subtitle">Collection complète d'animations Adobe Animate/CreateJS</p>
+        
+        <div class="stats">
+            <h3>22 Animations Disponibles</h3>
+            <p>Organisées en catégories pour une navigation optimale</p>
+        </div>
+        
+        <div class="nav-grid">
+            <div class="nav-card" onclick="window.location.href='schemas-basiques.html'">
+                <h2>📚 Schemas Basiques</h2>
+                <p>Les animations fondamentales et premiers concepts</p>
+                <div class="schema-list">Schemas 3, 5, 7, 8, 9P, 10</div>
+                <a href="schemas-basiques.html" class="nav-button">6 Animations</a>
+            </div>
+            
+            <div class="nav-card" onclick="window.location.href='schemas-intermediaires.html'">
+                <h2>🔧 Schemas Intermédiaires</h2>
+                <p>Concepts avancés et mécanismes complexes</p>
+                <div class="schema-list">Schemas 11P, 12, 13, 15, 16</div>
+                <a href="schemas-intermediaires.html" class="nav-button">5 Animations</a>
+            </div>
+            
+            <div class="nav-card" onclick="window.location.href='schemas-recents.html'">
+                <h2>🆕 Schemas Récents</h2>
+                <p>Les dernières animations et améliorations</p>
+                <div class="schema-list">Schemas 19, 20+calques, 21, 26</div>
+                <a href="schemas-recents.html" class="nav-button">4 Animations</a>
+            </div>
+            
+            <div class="nav-card" onclick="window.location.href='schemas-avances.html'">
+                <h2>🚀 Schemas Avancés</h2>
+                <p>Animations sophistiquées et techniques avancées</p>
+                <div class="schema-list">Schemas 28, 29, 30, 31, 32, 33, 9PV2</div>
+                <a href="schemas-avances.html" class="nav-button">7 Animations</a>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 40px;">
+            <p style="color: rgba(255,255,255,0.7); font-size: 0.9em;">
+                Cliquez sur une catégorie pour accéder aux animations correspondantes
+            </p>
+        </div>
+    </div>
+
+
+</body>
+</html>
